@@ -8,17 +8,18 @@
 
 <img width="1974" height="684" alt="Untitled138_20261222181638" src="https://github.com/user-attachments/assets/6f54589b-71b2-4ace-a19f-a3e5453386bc" />
 
-<img width="1974" height="726" alt="Untitled134_20261222135733" src="https://github.com/user-attachments/assets/412a8987-a6db-4907-a26a-90d7a07da765" />
-
 <div align="center">
   <details>
     <summary><b></b></summary>
     
-    discord
-            @enkandikka
+discord
+            
+  @enkandikka
     
   </details>
 </div>
+
+<img width="1974" height="726" alt="Untitled134_20261222135733" src="https://github.com/user-attachments/assets/412a8987-a6db-4907-a26a-90d7a07da765" />
 
 <img width="1974" height="759" alt="Untitled134_20261222135906" src="https://github.com/user-attachments/assets/f3278589-159d-454d-ae6b-a6112d562047" />
 
