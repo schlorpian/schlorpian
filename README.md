@@ -12,9 +12,9 @@
   <details>
     <summary><b></b></summary>
     
-![discord](https://discordapp.com/users/1228190794721001493/)
+[discord](https://discordapp.com/users/1228190794721001493/)
             
-  ![@enkandikka](https://github.com/enkandikka)
+  [@enkandikka](https://github.com/enkandikka)
     
   </details>
 </div>
