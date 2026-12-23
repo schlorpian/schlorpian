@@ -1,16 +1,15 @@
-## Hi there 👋
+<img width="1974" height="593" alt="Untitled135_20261222142152" src="https://github.com/user-attachments/assets/d38b4fc0-e78a-46d3-a624-47ca1d61a4ab" />
 
-<!--
-**schlorpian/schlorpian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="1974" height="657" alt="Untitled134_20261222135712" src="https://github.com/user-attachments/assets/3dc7b4be-2b95-4709-99f7-6612da99c748" />
 
-Here are some ideas to get you started:
+<img width="1974" height="684" alt="Untitled135_20261222142020" src="https://github.com/user-attachments/assets/2bfac3bc-e5b4-4654-b83d-986922ad93ba" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="1974" height="1009" alt="Untitled134_20261222135724" src="https://github.com/user-attachments/assets/e2b2b900-7723-49fd-9b5d-aa9a65cd0173" />
+
+<img width="993" height="357" alt="Untitled135_20261222142026" src="https://github.com/user-attachments/assets/2236a35b-4ca4-4dce-914f-8fb9880e48f2" />
+
+<img width="1974" height="726" alt="Untitled134_20261222135733" src="https://github.com/user-attachments/assets/412a8987-a6db-4907-a26a-90d7a07da765" />
+
+<img width="1974" height="759" alt="Untitled134_20261222135906" src="https://github.com/user-attachments/assets/f3278589-159d-454d-ae6b-a6112d562047" />
+
+<img width="1974" height="586" alt="Untitled135_20261222142148" src="https://github.com/user-attachments/assets/f1f0afee-b095-4038-9b27-ecd0627a8122" />
