@@ -10,6 +10,16 @@
 
 <img width="1974" height="726" alt="Untitled134_20261222135733" src="https://github.com/user-attachments/assets/412a8987-a6db-4907-a26a-90d7a07da765" />
 
+<div align="center">
+  <details>
+    <summary><b></b></summary>
+    
+    discord
+            @enkandikka
+    
+  </details>
+</div>
+
 <img width="1974" height="759" alt="Untitled134_20261222135906" src="https://github.com/user-attachments/assets/f3278589-159d-454d-ae6b-a6112d562047" />
 
 <img width="1974" height="586" alt="Untitled135_20261222142148" src="https://github.com/user-attachments/assets/f1f0afee-b095-4038-9b27-ecd0627a8122" />
